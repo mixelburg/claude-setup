@@ -1,0 +1,52 @@
+{
+  "mui-mcp": {
+    "type": "stdio",
+    "command": "npm",
+    "args": [
+      "exec",
+      "--yes",
+      "--",
+      "@mui/mcp@latest"
+    ],
+    "env": {}
+  },
+  "serena": {
+    "type": "stdio",
+    "command": "serena",
+    "args": [
+      "start-mcp-server",
+      "--context",
+      "claude-code",
+      "--project-from-cwd"
+    ],
+    "env": {}
+  },
+  "context7": {
+    "type": "http",
+    "url": "https://mcp.context7.com/mcp",
+    "headers": {
+      "CONTEXT7_API_KEY": "<CONTEXT7_API_KEY>"
+    }
+  },
+  "aws-mcp": {
+    "command": "uvx",
+    "args": [
+      "mcp-proxy-for-aws@latest",
+      "https://aws-mcp.us-east-1.api.aws/mcp",
+      "--metadata",
+      "INSTALL_SOURCE=aws-cli"
+    ]
+  },
+  "figma": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "figma-developer-mcp@latest",
+      "--stdio"
+    ],
+    "env": {
+      "FIGMA_API_KEY": "<FIGMA_API_KEY>"
+    }
+  }
+}
