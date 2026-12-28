@@ -37,6 +37,7 @@ The hook reads only the lines a commit adds, and lets them through when they giv
 
 ```ts
 // eslint-disable-next-line no-eval -- the input is a constant
+// skip: waits for the new API
 ```
 
 It steps aside in a repo that has its own `scripts/weakenedChecks.check.ts`. It does not notice deleted tests or
