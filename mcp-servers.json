@@ -1,15 +1,4 @@
 {
-  "mui-mcp": {
-    "type": "stdio",
-    "command": "npm",
-    "args": [
-      "exec",
-      "--yes",
-      "--",
-      "@mui/mcp@latest"
-    ],
-    "env": {}
-  },
   "serena": {
     "type": "stdio",
     "command": "serena",
@@ -36,17 +25,5 @@
       "--metadata",
       "INSTALL_SOURCE=aws-cli"
     ]
-  },
-  "figma": {
-    "type": "stdio",
-    "command": "npx",
-    "args": [
-      "-y",
-      "figma-developer-mcp@latest",
-      "--stdio"
-    ],
-    "env": {
-      "FIGMA_API_KEY": "<FIGMA_API_KEY>"
-    }
   }
 }
